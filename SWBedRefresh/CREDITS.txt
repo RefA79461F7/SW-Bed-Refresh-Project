@@ -1,0 +1,15 @@
+Sparkling Worlds · 闪耀世界医疗床重绘 / Glitterworld Hospital Bed Refresh
+Unofficial testing build v0.1.1, for use as a RimWorld mod.
+
+Original project and visual design reference: Sparkling Worlds, by Albion and contributors.
+Original mod credits include Halno for various building textures; individual attribution
+for this bed was not specified. This update was not produced or endorsed by the original team.
+Original mod: https://steamcommunity.com/sharedfiles/filedetails/?id=1123043922
+Author's license statement: https://ludeon.com/forums/index.php?topic=35373.0
+Adapted Sparkling Worlds material: CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Changes: redrawn bed and monitoring panels using AI-assisted artwork; fitted to
+the three original orientations with new grayscale bedding and matching secondary-color masks.
+RimWorld and the vanilla hospital bed visual reference belong to Ludeon Studios.
+This package contains the replacement art, not the original mod or standalone vanilla sprites.

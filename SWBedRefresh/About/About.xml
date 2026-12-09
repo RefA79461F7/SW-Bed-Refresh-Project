@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Sparkling Worlds · 闪耀世界医疗床重绘</name>
+  <author>奥克塔维斯、ChatGPT（GPT-6.2 Astra）</author>
+  <packageId>swbedrefresh.glitterworld.hospitalbed</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>Albion.SparklingWorlds.Full</packageId>
+      <displayName>Sparkling Worlds - Full Mod</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/1123043922</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter><li>Albion.SparklingWorlds.Full</li></loadAfter>
+  <description>重绘闪耀世界医疗床：新版式枕头与床架、双侧操作面板和床尾监护屏。床单沿用游戏配色。仅替换贴图；请排在 Sparkling Worlds - Full Mod 之后。
+  
+Unofficial local test build. Original mod: Sparkling Worlds by Albion and contributors. See CREDITS.txt.</description>
+</ModMetaData>
