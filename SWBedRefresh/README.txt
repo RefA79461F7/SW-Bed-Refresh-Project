@@ -1,4 +1,4 @@
-闪耀世界医疗床重绘 · 本地测试版 0.1.1
+闪耀世界医疗床重绘
 RimWorld 1.7 / Sparkling Worlds - Full Mod
 
 安装
